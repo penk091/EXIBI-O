@@ -1,0 +1,175 @@
+body{
+    margin:4%;
+    background:#031f01;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color:rgb(206,169,3);
+    font-size:60px;
+    text-align:center;
+}
+
+.linha-divisoria{
+    height:3px;
+    border:none;
+    background:rgb(206,169,3);
+    margin-bottom:35px;
+}
+
+.primeiralinha{
+    display:flex;
+    align-items:center;
+    gap: 15px;
+}
+
+.caixa-texto{
+    background:#2b1300;
+    padding:20px;
+    border-radius:20px;
+    width:60%;
+}
+
+.image1{
+    width:auto
+}
+
+.image1 img{
+    width:100%;
+    max-width:450px;
+    border-radius:20px;
+}
+
+.back{
+    background:#2b1300;
+    padding:20px;
+    border-radius:20px;
+    width:65%;
+    margin-left:auto;
+    margin-top:35px;
+
+    opacity:0;
+    visibility:hidden;
+    transition:opacity .5s;
+}
+
+.back.mostrar{
+    opacity:1;
+    visibility:visible;
+}
+
+p{
+    color:rgb(206,169,3);
+    font-size:20px;
+    line-height:1.8;
+    margin:0;
+}
+
+.categorias{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.categoria{
+    width:220px;
+    height:220px;
+    background:#2b1300;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    color:rgb(206,169,3);
+    transition:.3s;
+}
+
+.categoria:hover{
+    transform:scale(1.05);
+}
+
+.estoque{
+    background:#2b1300;
+    border-radius:20px;
+    text-align:center;
+}
+
+.produtos{
+    width: 90%;
+    margin: 40px auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card{
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    padding: 20px;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin: 15px 0 10px;
+}
+
+.card p{
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(206,169,3)
+}
+
+.quantidade{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.quantidade button{
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: rgb(206,169,3);
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.quantidade button:hover{
+    background: rgb(206,169,3);
+}
+
+.quantidade span{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+@media (min-width: 768px){
+    .produtos{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.card{
+    color: rgb(206,169,3);
+    background-color: #2b1300;
+}
